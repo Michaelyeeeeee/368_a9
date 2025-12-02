@@ -10,7 +10,7 @@ typedef struct _tnode
 {
     int label;      // Vertex ID
     int step_index; // Current step % N
-    long long distance;
+    int distance;
     int pred_vertex; // Label of predecessor
     int pred_step;   // Step of predecessor
 } tnode;
