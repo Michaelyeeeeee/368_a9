@@ -4,8 +4,6 @@
 #include <limits.h>
 #include "input.h"
 
-#define STATE_INDEX(label, step, N) ((label) * (N) + (step))
-
 typedef struct _tnode
 {
     int label;      // Vertex ID
